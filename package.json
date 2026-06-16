@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "dependencies": {
-    "jquery": "3.4.1",
+    "jquery": "3.5.0",
     "jquey": "^0.0.1-security",
     "react": "16.8.6",
     "react-dom": "16.8.6"
